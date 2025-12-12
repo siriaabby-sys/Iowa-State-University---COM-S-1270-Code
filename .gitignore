@@ -1,2 +1,4 @@
 .DS_Store
 git rm --cached '*.DS_Store'
+git commit -m "Remove .DS_Store files"
+git push origin <branch-name> --force
